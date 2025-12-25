@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Lugar Seguro - Para los días grises</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Fondo animado con partículas -->
+    <div class="bg-animation">
+        <div class="stars"></div>
+        <div class="twinkling"></div>
+        <div class="floating-hearts"></div>
+    </div>
+    
+    <!-- Contenedor principal -->
+    <main class="container">
+        <!-- Sección de bienvenida -->
+        <section class="welcome-section" id="welcome">
+            <div class="welcome-content">
+                <h1 class="welcome-title">
+                    <span class="title-line">Para los días en los que</span>
+                    <span class="title-line">me siento solo...</span>
+                </h1>
+                <div class="message-container">
+                    <p class="typing-text" id="typing-text"></p>
+                </div>
+                <button class="start-btn" id="start-btn">
+                    <i class="fas fa-heart"></i> Entrar a mi lugar seguro
+                </button>
+            </div>
+        </section>
+        
+        <!-- Sección principal (oculta al inicio) -->
+        <section class="main-section hidden" id="main-section">
+            <!-- Cabecera con título y controles -->
+            <header class="page-header">
+                <h1 class="page-title">
+                    <i class="fas fa-heart"></i> El regalo más lindo de mi vida
+                </h1>
+                <div class="controls">
+                    <button class="music-btn" id="music-btn">
+                        <i class="fas fa-play"></i> <span>Reproducir música</span>
+                    </button>
+                    <button class="info-btn" id="info-btn">
+                        <i class="fas fa-info-circle"></i>
+                    </button>
+                </div>
+            </header>
+            
+            <!-- Contenedor de la galería -->
+            <div class="gallery-container">
+                <div class="photo-frame">
+                    <div class="photo-counter">
+                        <span id="current-photo">1</span> / <span id="total-photos">49</span>
+                    </div>
+                    <div class="photo-wrapper">
+                        <img id="current-image" class="photo" src="" alt="Recuerdo especial">
+                        <div class="photo-overlay"></div>
+                    </div>
+                    <div class="photo-nav">
+                        <button class="nav-btn prev-btn" id="prev-btn">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="nav-btn next-btn" id="next-btn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Texto emocional -->
+                <div class="emotional-text">
+                    <p class="text-line" id="text-line-1">Cada foto es un recuerdo que me mantiene de pie.</p>
+                    <p class="text-line" id="text-line-2">Ella es lo más lindo que llegó a mi vida.</p>
+                    <p class="text-line" id="text-line-3">Y aunque a veces estemos lejos, nuestro amor es más fuerte.</p>
+                </div>
+            </div>
+            
+            <!-- Frase del día -->
+            <div class="quote-container">
+                <p class="quote" id="daily-quote">"El amor no necesita ser perfecto, solo necesita ser verdadero."</p>
+            </div>
+            
+            <!-- Notas personales -->
+            <div class="notes-container">
+                <h3 class="notes-title">
+                    <i class="fas fa-feather-alt"></i> Mis pensamientos para ti
+                </h3>
+                <div class="notes-content">
+                    <p class="note">A veces me pregunto qué hice para merecer algo tan hermoso en mi vida.</p>
+                    <p class="note">Tu sonrisa es el lugar más seguro que conozco.</p>
+                    <p class="note">En cada recuerdo contigo encuentro razones para seguir adelante.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Modal de información -->
+        <div class="modal-overlay hidden" id="modal-overlay">
+            <div class="modal">
+                <button class="close-modal" id="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+                <h2 class="modal-title">
+                    <i class="fas fa-heart-circle-check"></i> Este espacio es solo para mí
+                </h2>
+                <div class="modal-content">
+                    <p>Esta página es mi refugio personal para esos días en los que la tristeza parece ganar terreno.</p>
+                    <p>Cada foto aquí representa un momento especial con la persona que iluminó mi vida de una manera que nunca creí posible.</p>
+                    <p>Cuando siento que el mundo pesa demasiado, vengo aquí a recordar que el amor verdadero existe, que soy amado, y que hay belleza incluso en los días más grises.</p>
+                    <p>Aquí guardo la prueba de que, en medio de todo, llegó a mi vida el regalo más hermoso: ella.</p>
+                </div>
+                <div class="modal-footer">
+                    <p class="signature">— Un lugar seguro para el corazón</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Audio para la música de fondo -->
+    <audio id="background-music" loop>
+        <source src="Robleis - SEÑAL (Official Video).mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+    
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
